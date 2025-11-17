@@ -1,0 +1,5 @@
+Image,Mode,Time (s),PSNR_Compression,SSIM_Compression,PSNR,SSIM,NPCR_Image (%),UACI_Image (%),NPCR_Encrypted (%),UACI_Encrypted (%),Entropy_Original,Entropy_Encrypted,Corr_Orig,Corr_Decrypted
+imag4.dcm,CBC,0.057,40.84,0.9018,41.46,0.9026,76.01,34.09,99.59,33.46,5.135,7.9998,0.9773,0.9762
+imag4.dcm,CFB,0.1813,40.84,0.9018,41.46,0.9026,76.01,34.09,99.61,33.45,5.135,7.9998,0.9773,0.9762
+imag4.dcm,OFB,0.0321,40.84,0.9018,41.46,0.9026,76.01,34.09,99.62,33.45,5.135,7.9998,0.9773,0.9762
+imag4.dcm,CTR,0.0239,40.84,0.9018,41.46,0.9026,76.01,34.09,0.0,0.0,5.135,7.9998,0.9773,0.9762
